@@ -95,3 +95,5 @@ See `test-agents/` for example input (vulnerable agent) and output (hardened age
 ## License
 
 MIT
+
+Built by [Garrett Siegel](https://garrettsiegel.com/).
